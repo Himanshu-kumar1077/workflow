@@ -1,9 +1,9 @@
 name: Himanshu kumar
 on:
   push:
-  branche: [ main ]
+  branches: [ main ]
   jobs:
-  demo:
+    demo:
   runs-on: ubuntu- latest
   steps:
   - name: Greetings
